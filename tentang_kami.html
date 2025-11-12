@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tentang Kami - Ngolab</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css" />
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/remixicon@2.5.0/fonts/remixicon.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <style>
+    /* Pola untuk footer gelap (SAMA DENGAN BERANDA.HTML) */
+    .oriental-pattern {
+      background-image: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23f59e0b' fill-opacity='0.1'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+    }
+  </style>
+</head>
+
+<body class="overflow-x-hidden bg-gray-50 text-gray-800">
+
+  <!-- Header dengan Efek Glassmorphism (Modern - Link "Tentang Kami" aktif) -->
+  <header class="bg-white/90 backdrop-blur-md shadow-md sticky top-0 z-50 transition-all duration-300">
+    <div class="max-w-screen-xl mx-auto px-6 py-4 flex items-center justify-between">
+      <!-- Logo -->
+      <a href="beranda.html" class="flex items-center space-x-3">
+        <img src="img/logo.png" class="w-16 h-16 object-contain" alt="Ngolab Logo"
+          onerror="this.src='https://placehold.co/64x64/f97316/white?text=Logo'">
+      </a>
+      <!-- Navigasi -->
+      <nav class="hidden md:flex space-x-8 text-lg font-medium">
+        <a href="beranda.html" class="text-gray-700 hover:text-orange-500 transition-colors">Beranda</a>
+        <a href="menu.html" class="text-gray-700 hover:text-orange-500 transition-colors">Menu</a>
+        <a href="artikel.html" class="text-gray-700 hover:text-orange-500 transition-colors">Postingan</a>
+        <a href="tentang_kami.html" class="text-orange-500 font-semibold transition-colors">Tentang Kami</a>
+      </nav>
+      <!-- Hamburger (untuk mobile) -->
+      <button class="md:hidden text-gray-700 text-2xl">
+        <i class="fas fa-bars"></i>
+      </button>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="py-16 px-6 max-w-6xl mx-auto">
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-10 items-center">
+      <div data-aos="fade-right">
+        <h2 class="text-4xl font-bold mb-4 leading-tight">Ngolab<br><span class="text-orange-500">About Wellnesssty</span>
+        </h2>
+        <p class="text-lg text-gray-700 mb-6">
+          Adalah startup kuliner yang menggabungkan cita rasa autentik dengan semangat kolaborasi. Kami menghadirkan
+          Bakso dan Mie Yamin yang terjangkau, dicintai, dan berkualitas dengan resep yang terus dikembangkan melalui
+          inovasi.
+        </p>
+        <a href="https://www.youtube.com/watch?v=xfM4X6inBUk" target="_blank"
+          class="inline-block bg-orange-500 hover:bg-orange-600 text-white px-6 py-3 rounded-full shadow-lg font-semibold transition-all duration-300 transform hover:scale-105">
+          <i class="fas fa-play mr-2"></i>
+          Watch the video
+        </a>
+      </div>
+      <div data-aos="fade-left" class="overflow-hidden rounded-2xl shadow-lg">
+        <img src="img/kolablama.jpeg" alt="Outlet Ko+Lab" class="w-full h-80 object-cover transition-transform duration-500 hover:scale-110"
+          onerror="this.src='https://placehold.co/600x320/f97316/white?text=Outlet'" />
+      </div>
+    </div>
+  </section>
+
+  <!-- Visi & Misi Section (Desain Baru) -->
+  <section class="py-16 px-6 bg-gray-50">
+    <div class="max-w-6xl mx-auto grid md:grid-cols-2 gap-10 items-center">
+      <div data-aos="fade-right" class="overflow-hidden rounded-2xl shadow-lg">
+        <img src="img/mieyamin.jpg" alt="Makanan Ko+Lab" class="w-full h-96 object-cover transition-transform duration-500 hover:scale-110"
+          onerror="this.src='https://placehold.co/600x384/f97316/white?text=Visi+Misi'" />
+      </div>
+      <div data-aos="fade-left" class="bg-white p-8 rounded-2xl shadow-lg">
+        <h3 class="text-3xl font-bold text-gray-800 mb-4">Visi</h3>
+        <p class="text-base text-gray-700 mb-6">
+          Berdiri dengan misi tak sekadar menjual makanan, Ko+Lab hadir sebagai ruang kolaboratif yang mendukung
+          pertumbuhan pelaku UMKM lokal di bidang kuliner.
+        </p>
+        <h3 class="text-3xl font-bold text-gray-800 mb-4">Misi</h3>
+        <p class="text-base text-gray-700">
+          Berdiri dengan misi tak sekadar menjual makanan, Ko+Lab hadir sebagai ruang kolaboratif yang mendukung
+          pertumbuhan pelaku UMKM lokal di bidang kuliner.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Jam Operasional (Desain Baru) -->
+  <section class="py-16 px-6 bg-gray-50">
+    <div class="max-w-4xl mx-auto text-center bg-white p-10 rounded-2xl shadow-lg" data-aos="zoom-in">
+      <h3 class="text-3xl font-bold mb-4">Operasional</h3>
+      <p class="text-base text-gray-700">Ko+Lab membuka pintu setiap hari untuk mendukung kolaborasi dan pertumbuhan
+        UMKM kuliner.</p>
+      <p class="text-base text-gray-700 mb-4">
+        Kami juga menyediakan <strong class="text-orange-500">Paket Rapat</strong> dengan fasilitas nyaman, cocok untuk
+        kegiatan komunitas, presentasi, atau diskusi tim.
+      </p>
+      <p class="text-xl font-semibold mt-2 text-orange-600">Setiap Hari: 10.00 - 22.00</p>
+
+      <div class="flex flex-wrap justify-center gap-4 mt-8">
+        <a href="https://www.instagram.com/ngolabcafe?igsh=MW04cmZwMnd2cG5zNw=="
+          class="inline-block bg-orange-100 text-orange-600 hover:bg-orange-200 px-6 py-3 rounded-full font-semibold transition-all duration-300 transform hover:scale-105">
+          <i class="fab fa-instagram mr-2"></i>
+          Lihat Instagram
+        </a>
+        <a href="https://wa.me/6285895294530?text=Halo%2C%20saya%20mau%20pesan%20Paket%20Rapat"
+          class="inline-block bg-orange-500 hover:bg-orange-600 text-white px-6 py-3 rounded-full shadow-lg font-semibold transition-all duration-300 transform hover:scale-105">
+          <i class="fab fa-whatsapp mr-2"></i>
+          Pesan Paket Rapat
+        </a>
+      </div>
+    </div>
+
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mt-12 max-w-6xl mx-auto px-6">
+      <div data-aos="fade-up" data-aos-delay="0" class="overflow-hidden rounded-2xl shadow-lg">
+        <img src="img/logo.png" alt="Tim Ko+Lab" class="w-full h-64 object-cover transition-transform duration-500 hover:scale-110"
+          onerror="this.src='https://placehold.co/400x256/f97316/white?text=Tim+Ngolab'" />
+      </div>
+      <div data-aos="fade-up" data-aos-delay="100" class="overflow-hidden rounded-2xl shadow-lg">
+        <img src="img/kolablama.jpeg" alt="Kolaborasi UMKM" class="w-full h-64 object-cover transition-transform duration-500 hover:scale-110"
+          onerror="this.src='https://placehold.co/400x256/f97316/white?text=Kolaborasi'" />
+      </div>
+      <div data-aos="fade-up" data-aos-delay="200" class="overflow-hidden rounded-2xl shadow-lg">
+        <img src="img/fototeam.jpg" alt="Komunitas Ko+Lab" class="w-full h-64 object-cover transition-transform duration-500 hover:scale-110"
+          onerror="this.src='https://placehold.co/400x256/f97316/white?text=Komunitas'" />
+      </div>
+    </div>
+  </section>
+
+  <!-- Lokasi (Sudah Modern) -->
+  <section id="lokasiSection" class="py-10 max-w-4xl mx-auto px-6">
+    <h2 class="text-center text-3xl font-bold mb-6 text-gray-800">Lokasi Kami</h2>
+    <p class="text-center text-gray-700 mb-6">
+      Gedung Selaru, Telkom University, Jl. Telekomunikasi No.1, Sukapura, Kec. Dayeuhkolot, Kabupaten Bandung, Jawa
+      Barat
+      40257
+    </p>
+    <div class="aspect-w-16 aspect-h-9 rounded-2xl overflow-hidden shadow-lg border-4 border-white">
+      <iframe
+        src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d7920.6183441818785!2d107.6315265!3d-6.9728038!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e68e91a93784ddd%3A0x624acd474a796743!2sNgolab%20Express%20Cafe!5e0!3m2!1sid!2sid!4v1754381506341!5m2!1sid!2sid"
+        allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade" class="w-full h-full"></iframe>
+    </div>
+  </section>
+
+
+  <!-- Footer dengan tema oriental dan warna gelap (Konsisten) -->
+  <footer
+    class="relative w-full bg-gradient-to-br from-gray-900 via-gray-800 to-black text-white py-16 overflow-hidden mt-20">
+    <!-- Oriental pattern background -->
+    <div class="absolute inset-0 oriental-pattern opacity-20"></div>
+
+    <!-- Decorative elements -->
+    <div
+      class="absolute top-0 left-0 w-32 h-32 bg-gradient-to-r from-yellow-400/20 to-orange-400/20 rounded-full blur-xl">
+    </div>
+    <div
+      class="absolute bottom-0 right-0 w-48 h-48 bg-gradient-to-r from-red-400/20 to-pink-400/20 rounded-full blur-xl">
+    </div>
+
+    <div class="relative max-w-7xl mx-auto px-6 w-full">
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 mb-12">
+
+        <!-- Brand Section -->
+        <div class="lg:col-span-2 space-y-6">
+          <div class="flex items-center space-x-4">
+            <img src="img/logo.png" class="w-16 h-16 object-contain" alt="Logo Ngolab Footer"
+              onerror="this.src='https://placehold.co/64x64/f97316/white?text=Logo'">
+            <div>
+              <h3
+                class="text-2xl font-bold bg-gradient-to-r from-yellow-400 to-orange-400 bg-clip-text text-transparent">
+                Ngolab</h3>
+              <p class="text-orange-200">Rasa Oriental Autentik</p>
+            </div>
+          </div>
+
+          <div class="space-y-3">
+            <div class="flex items-center space-x-3">
+              <i class="fas fa-envelope text-yellow-400"></i>
+              <a href="mailto:Faisya30@gmail.com" class="text-yellow-400 hover:text-yellow-300 transition-colors">
+                Faisya30@gmail.com
+              </a>
+            </div>
+            <div class="flex items-start space-x-3">
+              <i class="fas fa-map-marker-alt text-yellow-400 mt-1"></i>
+              <p class="text-gray-300 text-sm leading-relaxed">
+                Gedung Selaru, Telkom University<br />
+                Jl. Telekomunikasi No.1, Sukapura<br />
+                Kec. Dayeuhkolot, Kabupaten Bandung<br />
+                Jawa Barat 40257
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Menu Quick Links -->
+        <div class="space-y-4">
+          <h4 class="text-xl font-bold text-yellow-400 border-b-2 border-yellow-400/30 pb-2">Menu Favorit</h4>
+          <ul class="space-y-3 text-gray-300">
+            <li>
+              <a href="menu.html" class="hover:text-yellow-400 transition-colors flex items-center space-x-2">
+                <i class="fas fa-utensils text-sm"></i>
+                <span>Mie Yamin</span>
+              </a>
+            </li>
+            <li>
+              <a href="menu.html" class="hover:text-yellow-400 transition-colors flex items-center space-x-2">
+                <i class="fas fa-bowl-food text-sm"></i>
+                <span>Bakso Mas Yanto</span>
+              </a>
+            </li>
+            <li>
+              <a href="menu.html" class="hover:text-yellow-400 transition-colors flex items-center space-x-2">
+                <i class="fas fa-glass-water text-sm"></i>
+                <span>Dorinku</span>
+              </a>
+            </li>
+            <li>
+              <a href="menu.html" class="hover:text-yellow-400 transition-colors flex items-center space-x-2">
+                <i class="fas fa-fire text-sm"></i>
+                <span>Menu Paket Rapat</span>
+              </a>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Social & Support -->
+        <div class="space-y-4">
+          <h4 class="text-xl font-bold text-yellow-400 border-b-2 border-yellow-400/30 pb-2">Ikuti Kami</h4>
+
+          <!-- Social Media Links -->
+          <div class="flex flex-col space-y-3">
+            <a href="https://www.instagram.com/ngolab_fit?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw=="
+              target="_blank"
+              class="flex items-center space-x-3 text-gray-300 hover:text-pink-400 transition-colors group">
+              <div
+                class="w-10 h-10 bg-gradient-to-r from-pink-500 to-purple-500 rounded-full flex items-center justify-center group-hover:scale-110 transition-transform">
+                <i class="fab fa-instagram text-white"></i>
+              </div>
+              <span>ngolab_fit</span>
+            </a>
+
+            <a href="https://www.tiktok.com/@warmingupid?_t=ZS-8yh44z3eMYZ&_r=1" target="_blank"
+              class="flex items-center space-x-3 text-gray-300 hover:text-red-400 transition-colors group">
+              <div
+                class="w-10 h-10 bg-gradient-to-r from-red-500 to-pink-500 rounded-full flex items-center justify-center group-hover:scale-110 transition-transform">
+                <i class="fab fa-tiktok text-white"></i>
+              </div>
+              <span>warmingupid</span>
+            </a>
+
+            <a href="https://wa.me/6285895294530" target="_blank"
+              class="flex items-center space-x-3 text-gray-300 hover:text-green-400 transition-colors group">
+              <div
+                class="w-10 h-10 bg-gradient-to-r from-green-500 to-green-600 rounded-full flex items-center justify-center group-hover:scale-110 transition-transform">
+                <i class="fab fa-whatsapp text-white"></i>
+              </div>
+              <span>WhatsApp</span>
+            </a>
+          </div>
+
+          <!-- Support Links -->
+          <div class="pt-4 space-y-2">
+            <a href="#" class="block text-gray-400 hover:text-white transition-colors text-sm">
+              <i class="fas fa-shield-alt mr-2"></i>Privacy Policy
+            </a>
+            <a href="#" class="block text-gray-400 hover:text-white transition-colors text-sm">
+              <i class="fas fa-certificate mr-2"></i>Halal Certificate
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Bottom Section -->
+      <div class="border-t border-gray-600 pt-8 mt-8">
+        <div class="flex justify-center items-center">
+          <div class="text-center">
+            <p class="text-gray-400 text-sm">
+              © 2025 <span class="text-yellow-400 font-semibold">Ngolab™</span>. All Rights Reserved.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- AOS Animation JS -->
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script>
+    AOS.init({
+      duration: 1000, // durasi animasi (ms)
+      once: true // hanya muncul sekali saat scroll pertama
+    });
+  </script>
+</body>
+
+</html>

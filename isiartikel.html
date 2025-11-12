@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Artikel - Ngolab</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <style>
+    /* Pola untuk footer gelap (SAMA DENGAN BERANDA.HTML) */
+    .oriental-pattern {
+      background-image: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23f59e0b' fill-opacity='0.1'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+    }
+  </style>
+</head>
+
+<body class="flex flex-col min-h-screen bg-gray-50">
+
+  <!-- Header dengan Efek Glassmorphism (Modern - Link "Postingan" aktif) -->
+  <header class="bg-white/90 backdrop-blur-md shadow-md sticky top-0 z-50 transition-all duration-300">
+    <div class="max-w-screen-xl mx-auto px-6 py-4 flex items-center justify-between">
+      <!-- Logo -->
+      <a href="beranda.html" class="flex items-center space-x-3">
+        <img src="img/logo.png" class="w-16 h-16 object-contain" alt="Ngolab Logo"
+          onerror="this.src='https://placehold.co/64x64/f97316/white?text=Logo'">
+      </a>
+      <!-- Navigasi -->
+      <nav class="hidden md:flex space-x-8 text-lg font-medium">
+        <a href="beranda.html" class="text-gray-700 hover:text-orange-500 transition-colors">Beranda</a>
+        <a href="menu.html" class="text-gray-700 hover:text-orange-500 transition-colors">Menu</a>
+        <a href="artikel.html" class="text-orange-500 font-semibold transition-colors">Postingan</a>
+        <a href="tentang_kami.html" class="text-gray-700 hover:text-orange-500 transition-colors">Tentang Kami</a>
+      </nav>
+      <!-- Hamburger (untuk mobile) -->
+      <button class="md:hidden text-gray-700 text-2xl">
+        <i class="fas fa-bars"></i>
+      </button>
+    </div>
+  </header>
+
+  <!-- Artikel Detail -->
+  <main class="max-w-3xl mx-auto w-full bg-white rounded-2xl shadow-lg p-6 sm:p-10 my-12">
+    <div class="mb-8">
+      <a href="artikel.html"
+        class="inline-flex items-center bg-gray-100 hover:bg-gray-200 text-gray-800 px-4 py-2 rounded-full font-semibold transition-all">
+        <i class="fas fa-arrow-left mr-2"></i>
+        Kembali ke Artikel
+      </a>
+    </div>
+
+    <h1 class="text-3xl sm:text-4xl font-bold text-gray-900 mb-6">5 Cara Cerdas Atur Uang Jajan Anak Rantau</h1>
+
+    <div class="flex justify-center mb-8 overflow-hidden rounded-2xl shadow-md">
+      <img src="img/Money.jpg" alt="Ilustrasi Uang" class="w-full h-auto object-cover"
+        onerror="this.src='https://placehold.co/600x400/f97316/white?text=Artikel'" />
+    </div>
+
+    <div class="text-center text-gray-600 mb-8 text-lg italic">
+      <p>Menjadi anak rantau bukan hanya soal tinggal jauh dari orang tua, tapi juga belajar mandiri — terutama dalam
+        hal keuangan.<br />
+        Supaya nggak “nangis dompet” di akhir bulan, yuk simak 5 tips cerdas berikut ini!</p>
+    </div>
+
+    <div class="text-gray-800 space-y-6 leading-relaxed">
+
+      <div>
+        <strong class="text-lg font-semibold text-gray-900">1. Catat Semua Pengeluaran Harian</strong>
+        <p class="mt-2 text-gray-700">Langkah pertama dan paling penting adalah mencatat pengeluaranmu setiap hari.
+          Banyak mahasiswa yang tidak sadar uangnya cepat habis karena tidak pernah tahu ke mana saja perginya. Kamu
+          bisa menggunakan buku catatan kecil, atau lebih praktis lagi, gunakan Google Sheets atau aplikasi seperti
+          Money Lover. Catat pengeluaran sekecil apa pun, bahkan jajan kopi Rp5.000 pun masukin. Dengan begitu, kamu
+          bisa tahu pos mana yang paling boros dan mulai menguranginya.</p>
+      </div>
+
+      <div>
+        <strong class="text-lg font-semibold text-gray-900">2. Terapkan Aturan 50:30:20</strong>
+        <p class="mt-2 text-gray-700">Agar uangmu lebih tertata, kamu bisa menerapkan prinsip 50:30:20 dalam pembagian
+          uang jajan bulanan:</p>
+        <ul class="list-disc list-inside space-y-2 mt-4 ml-4 text-gray-700">
+          <li>50% untuk kebutuhan pokok seperti makan, kos, transportasi, dan kuota.</li>
+          <li>30% untuk keinginan seperti nongkrong, nonton, atau jajan online.</li>
+          <li>20% untuk tabungan, dana darurat, atau bayar cicilan (jika ada).</li>
+        </ul>
+        <p class="mt-2 text-gray-700">Dengan sistem ini, kamu bisa belajar membedakan mana yang kebutuhan dan mana yang
+          hanya keinginan.</p>
+      </div>
+
+      <div>
+        <strong class="text-lg font-semibold text-gray-900">3. Gunakan E-Wallet yang Punya Fitur Budgeting</strong>
+        <p class="mt-2 text-gray-700">Zaman sekarang, e-wallet bukan hanya untuk bayar-bayar saja. Banyak aplikasi
+          dompet digital yang sudah dilengkapi fitur budgeting. Contohnya, kamu bisa atur limit mingguan, pantau
+          pengeluaran berdasarkan kategori, bahkan dapat notifikasi saat kamu mulai boros. Pilih e-wallet yang
+          user-friendly dan bisa membantu kamu tetap disiplin.</p>
+      </div>
+
+      <div>
+        <strong class="text-lg font-semibold text-gray-900">4. Belanja Mingguan, Bukan Harian</strong>
+        <p class="mt-2 text-gray-700">Kalau kamu terbiasa beli makanan atau kebutuhan sehari-hari secara harian, cobalah
+          ubah kebiasaan ini jadi belanja sekali seminggu. Selain lebih hemat, kamu juga bisa lebih terencana.
+          Misalnya, beli sayur, telur, dan bumbu dapur untuk seminggu. Bawa list belanja agar tidak tergoda beli yang
+          tidak penting. Belanja mingguan juga bikin kamu lebih hemat waktu dan energi.</p>
+      </div>
+
+      <div>
+        <strong class="text-lg font-semibold text-gray-900">5. Masak Sendiri Minimal 3x Seminggu</strong>
+        <p class="mt-2 text-gray-700">Makan di luar atau pesan online memang praktis, tapi dompetmu bisa cepat “kering”.
+          Solusinya? Coba biasakan masak sendiri minimal 3 kali dalam seminggu. Masakan sederhana seperti nasi goreng,
+          mie tumis, atau telur dadar sudah cukup. Selain lebih hemat, kamu juga bisa menjaga kebersihan dan kesehatan
+          makananmu. Bonusnya, kamu bisa eksplor menu baru dan mungkin malah jadi jago masak!</p>
+      </div>
+
+      <div class="text-center mt-10 pt-6 border-t border-gray-200">
+        <p class="font-medium text-gray-800">Dengan menerapkan lima cara ini, kamu bisa hidup lebih teratur dan bebas
+          dari stres akhir bulan. Ingat, jadi anak rantau itu bukan berarti hidup susah, tapi kesempatan buat belajar
+          lebih mandiri. Yuk mulai atur keuanganmu dari sekarang!</p>
+      </div>
+    </div>
+  </main>
+
+  <!-- Footer dengan tema oriental dan warna gelap (Konsisten) -->
+  <footer
+    class="relative w-full bg-gradient-to-br from-gray-900 via-gray-800 to-black text-white py-16 overflow-hidden mt-20">
+    <!-- Oriental pattern background -->
+    <div class="absolute inset-0 oriental-pattern opacity-20"></div>
+
+    <!-- Decorative elements -->
+    <div
+      class="absolute top-0 left-0 w-32 h-32 bg-gradient-to-r from-yellow-400/20 to-orange-400/20 rounded-full blur-xl">
+    </div>
+    <div
+      class="absolute bottom-0 right-0 w-48 h-48 bg-gradient-to-r from-red-400/20 to-pink-400/20 rounded-full blur-xl">
+    </div>
+
+    <div class="relative max-w-7xl mx-auto px-6 w-full">
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 mb-12">
+
+        <!-- Brand Section -->
+        <div class="lg:col-span-2 space-y-6">
+          <div class="flex items-center space-x-4">
+            <img src="img/logo.png" class="w-16 h-16 object-contain" alt="Logo Ngolab Footer"
+              onerror="this.src='https://placehold.co/64x64/f97316/white?text=Logo'">
+            <div>
+              <h3
+                class="text-2xl font-bold bg-gradient-to-r from-yellow-400 to-orange-400 bg-clip-text text-transparent">
+                Ngolab</h3>
+              <p class="text-orange-200">Rasa Oriental Autentik</p>
+            </div>
+          </div>
+
+          <div class="space-y-3">
+            <div class="flex items-center space-x-3">
+              <i class="fas fa-envelope text-yellow-400"></i>
+              <a href="mailto:Faisya30@gmail.com" class="text-yellow-400 hover:text-yellow-300 transition-colors">
+                Faisya30@gmail.com
+              </a>
+            </div>
+            <div class="flex items-start space-x-3">
+              <i class="fas fa-map-marker-alt text-yellow-400 mt-1"></i>
+              <p class="text-gray-300 text-sm leading-relaxed">
+                Gedung Selaru, Telkom University<br />
+                Jl. Telekomunikasi No.1, Sukapura<br />
+                Kec. Dayeuhkolot, Kabupaten Bandung<br />
+                Jawa Barat 40257
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Menu Quick Links -->
+        <div class="space-y-4">
+          <h4 class="text-xl font-bold text-yellow-400 border-b-2 border-yellow-400/30 pb-2">Menu Favorit</h4>
+          <ul class="space-y-3 text-gray-300">
+            <li>
+              <a href="menu.html" class="hover:text-yellow-400 transition-colors flex items-center space-x-2">
+                <i class="fas fa-utensils text-sm"></i>
+                <span>Mie Yamin</span>
+              </a>
+            </li>
+            <li>
+              <a href="menu.html" class="hover:text-yellow-400 transition-colors flex items-center space-x-2">
+                <i class="fas fa-bowl-food text-sm"></i>
+                <span>Bakso Mas Yanto</span>
+              </a>
+            </li>
+            <li>
+              <a href="menu.html" class="hover:text-yellow-400 transition-colors flex items-center space-x-2">
+                <i class="fas fa-glass-water text-sm"></i>
+                <span>Dorinku</span>
+              </a>
+            </li>
+            <li>
+              <a href="menu.html" class="hover:text-yellow-400 transition-colors flex items-center space-x-2">
+                <i class="fas fa-fire text-sm"></i>
+                <span>Menu Paket Rapat</span>
+              </a>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Social & Support -->
+        <div class="space-y-4">
+          <h4 class="text-xl font-bold text-yellow-400 border-b-2 border-yellow-400/30 pb-2">Ikuti Kami</h4>
+
+          <!-- Social Media Links -->
+          <div class="flex flex-col space-y-3">
+            <a href="https://www.instagram.com/ngolab_fit?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw=="
+              target="_blank"
+              class="flex items-center space-x-3 text-gray-300 hover:text-pink-400 transition-colors group">
+              <div
+                class="w-10 h-10 bg-gradient-to-r from-pink-500 to-purple-500 rounded-full flex items-center justify-center group-hover:scale-110 transition-transform">
+                <i class="fab fa-instagram text-white"></i>
+              </div>
+              <span>ngolab_fit</span>
+            </a>
+
+            <a href="https://www.tiktok.com/@warmingupid?_t=ZS-8yh44z3eMYZ&_r=1" target="_blank"
+              class="flex items-center space-x-3 text-gray-300 hover:text-red-400 transition-colors group">
+              <div
+                class="w-10 h-10 bg-gradient-to-r from-red-500 to-pink-500 rounded-full flex items-center justify-center group-hover:scale-110 transition-transform">
+                <i class="fab fa-tiktok text-white"></i>
+              </div>
+              <span>warmingupid</span>
+            </a>
+
+            <a href="https://wa.me/6285895294530" target="_blank"
+              class="flex items-center space-x-3 text-gray-300 hover:text-green-400 transition-colors group">
+              <div
+                class="w-10 h-10 bg-gradient-to-r from-green-500 to-green-600 rounded-full flex items-center justify-center group-hover:scale-110 transition-transform">
+                <i class="fab fa-whatsapp text-white"></i>
+              </div>
+              <span>WhatsApp</span>
+            </a>
+          </div>
+
+          <!-- Support Links -->
+          <div class="pt-4 space-y-2">
+            <a href="#" class="block text-gray-400 hover:text-white transition-colors text-sm">
+              <i class="fas fa-shield-alt mr-2"></i>Privacy Policy
+            </a>
+            <a href="#" class="block text-gray-400 hover:text-white transition-colors text-sm">
+              <i class="fas fa-certificate mr-2"></i>Halal Certificate
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Bottom Section -->
+      <div class="border-t border-gray-600 pt-8 mt-8">
+        <div class="flex justify-center items-center">
+          <div class="text-center">
+            <p class="text-gray-400 text-sm">
+              © 2025 <span class="text-yellow-400 font-semibold">Ngolab™</span>. All Rights Reserved.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script>
+    if (window.AOS) AOS.init();
+  </script>
+
+</body>
+
+</html>
