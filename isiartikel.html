@@ -21,17 +21,17 @@
   <header class="bg-white/90 backdrop-blur-md shadow-md sticky top-0 z-50 transition-all duration-300">
     <div class="max-w-screen-xl mx-auto px-6 py-4 flex items-center justify-between">
       <!-- Logo -->
-      <a href="beranda.html" class="flex items-center space-x-3">
-        <img src="img/logo.png" class="w-16 h-16 object-contain" alt="Ngolab Logo"
-          onerror="this.src='https://placehold.co/64x64/f97316/white?text=Logo'">
+      <a href="index.html" class="flex-shrink-0 flex items-center gap-2"> <!-- Link ke index.html -->
+        <img src="img/logo.png" class="w-16 h-16 object-contain" alt="Logo Bakso Mas Yanto">
       </a>
-      <!-- Navigasi -->
-      <nav class="hidden md:flex space-x-8 text-lg font-medium">
-        <a href="beranda.html" class="text-gray-700 hover:text-orange-500 transition-colors">Beranda</a>
-        <a href="menu.html" class="text-gray-700 hover:text-orange-500 transition-colors">Menu</a>
-        <a href="artikel.html" class="text-orange-500 font-semibold transition-colors">Postingan</a>
-        <a href="tentang_kami.html" class="text-gray-700 hover:text-orange-500 transition-colors">Tentang Kami</a>
-      </nav>
+      
+      <!-- Nav Links (Desktop) -->
+      <div class="hidden md:flex md:items-center md:space-x-6 lg:space-x-8">
+        <a href="beranda2.html" class="text-gray-900 font-bold transition duration-150">Beranda</a> <!-- Link Aktif -->
+        <a href="menu2.html" class="text-gray-700 hover:text-black font-medium transition duration-150">Menu</a>
+        <a href="artikel.html" class="text-gray-700 hover:text-black font-medium transition duration-150">Artikel</a>
+        <a href="tentang_kami.html" class="text-gray-700 hover:text-black font-medium transition duration-150">Tentang Kami</a>
+    </div>
       <!-- Hamburger (untuk mobile) -->
       <button class="md:hidden text-gray-700 text-2xl">
         <i class="fas fa-bars"></i>
@@ -257,7 +257,7 @@
       </div>
     </div>
   </footer>
-
+  
   <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
   <script>
     if (window.AOS) AOS.init();

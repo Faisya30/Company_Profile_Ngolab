@@ -1,0 +1,411 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bakso Mas Yanto - Kenikmatan Bakso Sejati</title>
+    <!-- Memuat Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Memuat font Poppins -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        /* Menerapkan font Poppins sebagai font default */
+        body {
+            font-family: 'Poppins', sans-serif;
+        }
+    </style>
+    <script>
+        // Konfigurasi custom Tailwind
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'brand-yellow': '#FACC15', // Mirip dengan bg-yellow-400
+                        'brand-yellow-light': '#FEF9C3', // Mirip dengan bg-yellow-100
+                        'brand-bg': '#FFFBEB', // Warna bg-amber-50 untuk latar belakang hangat
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-brand-bg"> <!-- Latar belakang hangat -->
+
+    <!-- Header / Navbar -->
+    <header class="bg-yellow-400 shadow-md sticky top-0 z-50">
+        <nav class="container mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <!-- Logo -->
+                <a href="index.html" class="flex-shrink-0 flex items-center gap-2"> <!-- Link ke index.html -->
+                  <img src="img/logo.png" class="w-16 h-16 object-contain" alt="Logo Bakso Mas Yanto">
+                </a>
+                
+                <!-- Nav Links (Desktop) -->
+                <div class="hidden md:flex md:items-center md:space-x-6 lg:space-x-8">
+                    <a href="beranda2.html" class="text-gray-900 font-bold transition duration-150">Beranda</a> <!-- Link Aktif -->
+                    <a href="menu2.html" class="text-gray-700 hover:text-black font-medium transition duration-150">Menu</a>
+                    <a href="artikel.html" class="text-gray-700 hover:text-black font-medium transition duration-150">Artikel</a>
+                    <a href="tentang_kami.html" class="text-gray-700 hover:text-black font-medium transition duration-150">Tentang Kami</a>
+                </div>
+                
+                <!-- Kontak Button (Desktop) -->
+                <div class="hidden md:block">
+                    <a href="menu2.html"" class="bg-white text-gray-800 font-semibold py-2 px-4 rounded-lg shadow-sm hover:bg-gray-100 transition duration-300">
+                        Pesan Sekarang
+                    </a>
+                </div>
+
+                <!-- Mobile Menu Button -->
+                <div class="md:hidden">
+                    <button type="button" class="text-gray-800 hover:text-black focus:outline-none" aria-label="Buka menu">
+                        <svg class="h-6 w-6" stroke="currentColor" fill="none" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+        
+        <!-- Hero Section -->
+        <section class="relative h-[60vh] min-h-[400px] flex items-center justify-center text-center text-white px-4">
+            <!-- Background Image -->
+            <div class="absolute inset-0">
+                <img src="https://placehold.co/1600x600/666/white?text=Semangkuk+Bakso+Lezat" 
+                     alt="Semangkuk bakso lezat disajikan di atas meja" 
+                     class="w-full h-full object-cover">
+                <!-- Overlay -->
+                <div class="absolute inset-0 bg-black/60"></div>
+            </div>
+            
+            <!-- Hero Content -->
+            <div class="relative z-10 max-w-2xl">
+                <h1 class="text-3xl sm:text-4xl lg:text-5xl font-bold leading-tight mb-4">
+                    Bakso Mas Yanto — Kenikmatan Bakso Sejati dari Hati
+                </h1>
+                <p class="text-lg sm:text-xl text-gray-200 mb-8">
+                    Dibuat dengan 100% daging sapi pilihan dan resep turun-temurun yang terjaga kualitasnya, menghadirkan cita rasa otentik yang tak terlupakan.
+                </p>
+                <!-- Tombol dibuat rounded-full -->
+                <a href="menu2.html"" class="bg-white text-gray-900 font-semibold py-3 px-8 rounded-full shadow-lg hover:bg-gray-100 transition duration-300 transform hover:scale-105">
+                    Lihat Menu
+                </a>
+            </div>
+        </section>
+
+        <!-- Membership Section -->
+        <section class="py-16 sm:py-24"> <!-- bg-white dihapus, diganti bg-brand-bg dari body -->
+            <div class="container mx-auto px-4 sm:px-6 lg:px-8 max-w-4xl text-center">
+                <h2 class="text-3xl font-bold text-gray-800 mb-12">
+                    Gabung Member Bakso Mas Yanto
+                </h2>
+                
+                <!-- Kartu dibuat lebih lembut: bg-white, rounded-2xl, shadow-xl -->
+                <div class="bg-white border-2 border-yellow-300 rounded-2xl p-6 sm:p-10 text-left shadow-xl transition-all duration-300 hover:shadow-2xl">
+                    <h3 class="text-2xl font-bold text-yellow-500 mb-4 text-center sm:text-left">
+                        Kartu Keanggotaan Premium
+                    </h3>
+                    <p class="text-gray-600 mb-6 text-center sm:text-left">
+                        Dapatkan penawaran eksklusif, poin reward, dan promo spesial hanya untuk anggota premium kami.
+                    </p>
+                    <ul class="space-y-3 mb-8">
+                        <li class="flex items-center">
+                            <svg class="h-6 w-6 text-yellow-500 mr-3 flex-shrink-0" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M9 12.75L11.25 15 15 9.75M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
+                            </svg>
+                            <span class="text-gray-700">Gratis 1 porsi bakso di hari ulang tahunmu.</span>
+                        </li>
+                        <li class="flex items-center">
+                            <svg class="h-6 w-6 text-yellow-500 mr-3 flex-shrink-0" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M9 12.75L11.25 15 15 9.75M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
+                            </svg>
+                            <span class="text-gray-700">Diskon 10% setiap transaksi (dine-in & takeaway).</span>
+                        </li>
+                        <li class="flex items-center">
+                            <svg class="h-6 w-6 text-yellow-500 mr-3 flex-shrink-0" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M9 12.75L11.25 15 15 9.75M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
+                            </svg>
+                            <span class="text-gray-700">Dapat poin di setiap pembelian untuk ditukar merchandise.</span>
+                        </li>
+                    </ul>
+                    <div class="text-center">
+                        <!-- Tombol dibuat rounded-full -->
+                        <a href="#" class="bg-yellow-400 text-gray-900 font-semibold py-3 px-8 rounded-full shadow-md hover:bg-yellow-500 transition duration-300">
+                            Daftar Sekarang
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Menu Terlaris Section -->
+        <section class="py-16 sm:py-24"> <!-- bg-gray-50 dihapus -->
+            <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+                <h2 class="text-3xl font-bold text-gray-800 text-center mb-12">
+                    Menu Terlaris Kami
+                </h2>
+                
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
+                    
+                    <!-- Menu Card 1: Dibuat rounded-2xl, shadow-xl, dan hover effect -->
+                    <div class="bg-white rounded-2xl shadow-xl overflow-hidden flex flex-col transition-all duration-300 hover:shadow-2xl transform hover:-translate-y-1">
+                        <img src="https://placehold.co/400x300/eee/666?text=Bakso+Urat" alt="Bakso Urat Kemerdekaan" class="w-full h-48 object-cover">
+                        <div class="p-6 flex-grow flex flex-col">
+                            <h3 class="text-xl font-bold text-gray-800 mb-2">Bakso Urat Kemerdekaan</h3>
+                            <p class="text-gray-600 mb-4 flex-grow">Bakso urat premium dengan kuah kaldu sapi yang gurih dan kaya rasa.</p>
+                            <p class="text-lg font-semibold text-gray-800 mb-4">Rp 25.000</p>
+                            <!-- Tombol dibuat rounded-full -->
+                            <a href="#" class="mt-auto w-full text-center bg-yellow-400 text-gray-900 font-semibold py-2 px-4 rounded-full shadow-md hover:bg-yellow-500 transition duration-300">
+                                Pesan Sekarang
+                            </a>
+                        </div>
+                    </div>
+                    
+                    <!-- Menu Card 2: Dibuat rounded-2xl, shadow-xl, dan hover effect -->
+                    <div class="bg-white rounded-2xl shadow-xl overflow-hidden flex flex-col transition-all duration-300 hover:shadow-2xl transform hover:-translate-y-1">
+                        <img src="https://placehold.co/400x300/eee/666?text=Bakso+Pangsit" alt="Bakso Komplit Pangsit" class="w-full h-48 object-cover">
+                        <div class="p-6 flex-grow flex flex-col">
+                            <h3 class="text-xl font-bold text-gray-800 mb-2">Bakso Komplit Pangsit</h3>
+                            <p class="text-gray-600 mb-4 flex-grow">Perpaduan bakso halus, bakso urat, tahu, siomay, dan pangsit goreng renyah.</p>
+                            <p class="text-lg font-semibold text-gray-800 mb-4">Rp 28.000</p>
+                            <!-- Tombol dibuat rounded-full -->
+                            <a href="#" class="mt-auto w-full text-center bg-yellow-400 text-gray-900 font-semibold py-2 px-4 rounded-full shadow-md hover:bg-yellow-500 transition duration-300">
+                                Pesan Sekarang
+                            </a>
+                        </div>
+                    </div>
+                    
+                    <!-- Menu Card 3: Dibuat rounded-2xl, shadow-xl, dan hover effect -->
+                    <div class="bg-white rounded-2xl shadow-xl overflow-hidden flex flex-col transition-all duration-300 hover:shadow-2xl transform hover:-translate-y-1">
+                        <img src="https://placehold.co/400x300/eee/666?text=Mie+Ayam+Bakso" alt="Mie Ayam Bakso" class="w-full h-48 object-cover">
+                        <div class="p-6 flex-grow flex flex-col">
+                            <h3 class="text-xl font-bold text-gray-800 mb-2">Mie Ayam Bakso</h3>
+                            <p class="text-gray-600 mb-4 flex-grow">Mie ayam klasik dengan topping ayam kecap dan 2 bakso halus spesial.</p>
+                            <p class="text-lg font-semibold text-gray-800 mb-4">Rp 22.000</p>
+                            <!-- Tombol dibuat rounded-full -->
+                            <a href="#" class="mt-auto w-full text-center bg-yellow-400 text-gray-900 font-semibold py-2 px-4 rounded-full shadow-md hover:bg-yellow-500 transition duration-300">
+                                Pesan Sekarang
+                            </a>
+                        </div>
+                    </div>
+                    
+                    <!-- Menu Card 4: Dibuat rounded-2xl, shadow-xl, dan hover effect -->
+                    <div class="bg-white rounded-2xl shadow-xl overflow-hidden flex flex-col transition-all duration-300 hover:shadow-2xl transform hover:-translate-y-1">
+                        <img src="https://placehold.co/400x300/eee/666?text=Es+Teler" alt="Es Teler Ngangenin" class="w-full h-48 object-cover">
+                        <div class="p-6 flex-grow flex flex-col">
+                            <h3 class="text-xl font-bold text-gray-800 mb-2">Es Teler Ngangenin</h3>
+                            <p class="text-gray-600 mb-4 flex-grow">Campuran alpukat, nangka, kelapa muda, dan cincau dengan sirup manis.</p>
+                            <p class="text-lg font-semibold text-gray-800 mb-4">Rp 18.000</p>
+                            <!-- Tombol dibuat rounded-full -->
+                            <a href="#" class="mt-auto w-full text-center bg-yellow-400 text-gray-900 font-semibold py-2 px-4 rounded-full shadow-md hover:bg-yellow-500 transition duration-300">
+                                Pesan Sekarang
+                            </a>
+                        </div>
+                    </div>
+                    
+                </div>
+            </div>
+        </section>
+
+        <!-- Promo Section -->
+        <section class="py-16 sm:py-24 bg-brand-yellow-light"> <!-- Warna dari config -->
+            <div class="container mx-auto px-4 sm:px-6 lg:px-8 max-w-3xl text-center">
+                <h2 class="text-3xl font-bold text-gray-800 mb-4">
+                    Jangan Lewatkan Promo Spesial!
+                </h2>
+                <p class="text-lg text-gray-700 mb-8">
+                    Ikuti media sosial kami atau daftar jadi member untuk mendapatkan informasi promo terbaru, diskon, dan penawaran menarik sebelum kehabisan.
+                </p>
+                <!-- Tombol dibuat rounded-full -->
+                <a href="#" class="bg-yellow-400 text-gray-900 font-semibold py-3 px-8 rounded-full shadow-md hover:bg-yellow-500 transition duration-300">
+                    Lihat Promo
+                </a>
+            </div>
+        </section>
+
+        <!-- Kunjungi Kami Section -->
+        <section class="py-16 sm:py-24"> <!-- bg-white dihapus -->
+            <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+                <h2 class="text-3xl font-bold text-gray-800 text-center mb-12">
+                    Kunjungi Kami
+                </h2>
+                
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-8 md:gap-12 items-center">
+                    <!-- Image -->
+                    <div>
+                        <!-- Gambar dibuat rounded-2xl dan shadow-xl -->
+                        <img src="https://placehold.co/600x400/333/white?text=Interior+Restoran" alt="Interior restoran Bakso Mas Yanto yang nyaman" class="w-full h-auto rounded-2xl shadow-xl object-cover">
+                    </div>
+                    
+                    <!-- Info -->
+                    <div class="md:pr-8">
+                        <h3 class="text-2xl font-bold text-yellow-500 mb-4">
+                            Bakso Mas Yanto Pusat
+                        </h3>
+                        <div class="space-y-3 text-gray-700 text-lg">
+                            <p>
+                                <span class="font-semibold">Alamat:</span><br>
+                                Jl. Kuliner No. 123, Kota Nikmat, 12345
+                            </p>
+                            <p>
+                                <span class="font-semibold">Jam Buka:</span><br>
+                                Senin - Minggu: 10.00 - 21.00
+                            </p>
+                        </div>
+                        <a href="#" class="inline-block mt-6 text-yellow-500 font-semibold hover:text-yellow-600 hover:underline transition duration-300">
+                            Lihat di Google Maps &rarr;
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer dengan tema oriental dan warna gelap (Konsisten) -->
+  <footer
+  class="relative w-full bg-gradient-to-br from-gray-900 via-gray-800 to-black text-white py-16 overflow-hidden mt-20">
+  <!-- Oriental pattern background -->
+  <div class="absolute inset-0 oriental-pattern opacity-20"></div>
+
+  <!-- Decorative elements -->
+  <div
+    class="absolute top-0 left-0 w-32 h-32 bg-gradient-to-r from-yellow-400/20 to-orange-400/20 rounded-full blur-xl">
+  </div>
+  <div
+    class="absolute bottom-0 right-0 w-48 h-48 bg-gradient-to-r from-red-400/20 to-pink-400/20 rounded-full blur-xl">
+  </div>
+
+  <div class="relative max-w-7xl mx-auto px-6 w-full">
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 mb-12">
+
+      <!-- Brand Section -->
+      <div class="lg:col-span-2 space-y-6">
+        <div class="flex items-center space-x-4">
+          <img src="img/logo.png" class="w-16 h-16 object-contain" alt="Logo Ngolab Footer"
+            onerror="this.src='https://placehold.co/64x64/f97316/white?text=Logo'">
+          <div>
+            <h3
+              class="text-2xl font-bold bg-gradient-to-r from-yellow-400 to-orange-400 bg-clip-text text-transparent">
+              Ngolab</h3>
+            <p class="text-orange-200">Rasa Oriental Autentik</p>
+          </div>
+        </div>
+
+        <div class="space-y-3">
+          <div class="flex items-center space-x-3">
+            <i class="fas fa-envelope text-yellow-400"></i>
+            <a href="mailto:Faisya30@gmail.com" class="text-yellow-400 hover:text-yellow-300 transition-colors">
+              Faisya30@gmail.com
+            </a>
+          </div>
+          <div class="flex items-start space-x-3">
+            <i class="fas fa-map-marker-alt text-yellow-400 mt-1"></i>
+            <p class="text-gray-300 text-sm leading-relaxed">
+              Gedung Selaru, Telkom University<br />
+              Jl. Telekomunikasi No.1, Sukapura<br />
+              Kec. Dayeuhkolot, Kabupaten Bandung<br />
+              Jawa Barat 40257
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Menu Quick Links -->
+      <div class="space-y-4">
+        <h4 class="text-xl font-bold text-yellow-400 border-b-2 border-yellow-400/30 pb-2">Menu Favorit</h4>
+        <ul class="space-y-3 text-gray-300">
+          <li>
+            <a href="menu.html" class="hover:text-yellow-400 transition-colors flex items-center space-x-2">
+              <i class="fas fa-utensils text-sm"></i>
+              <span>Mie Yamin</span>
+            </a>
+          </li>
+          <li>
+            <a href="menu.html" class="hover:text-yellow-400 transition-colors flex items-center space-x-2">
+              <i class="fas fa-bowl-food text-sm"></i>
+              <span>Bakso Mas Yanto</span>
+            </a>
+          </li>
+          <li>
+            <a href="menu.html" class="hover:text-yellow-400 transition-colors flex items-center space-x-2">
+              <i class="fas fa-glass-water text-sm"></i>
+              <span>Dorinku</span>
+            </a>
+          </li>
+          <li>
+            <a href="menu.html" class="hover:text-yellow-400 transition-colors flex items-center space-x-2">
+              <i class="fas fa-fire text-sm"></i>
+              <span>Menu Paket Rapat</span>
+            </a>
+          </li>
+        </ul>
+      </div>
+
+      <!-- Social & Support -->
+      <div class="space-y-4">
+        <h4 class="text-xl font-bold text-yellow-400 border-b-2 border-yellow-400/30 pb-2">Ikuti Kami</h4>
+
+        <!-- Social Media Links -->
+        <div class="flex flex-col space-y-3">
+          <a href="https://www.instagram.com/ngolab_fit?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw=="
+            target="_blank"
+            class="flex items-center space-x-3 text-gray-300 hover:text-pink-400 transition-colors group">
+            <div
+              class="w-10 h-10 bg-gradient-to-r from-pink-500 to-purple-500 rounded-full flex items-center justify-center group-hover:scale-110 transition-transform">
+              <i class="fab fa-instagram text-white"></i>
+            </div>
+            <span>ngolab_fit</span>
+          </a>
+
+          <a href="https://www.tiktok.com/@warmingupid?_t=ZS-8yh44z3eMYZ&_r=1" target="_blank"
+            class="flex items-center space-x-3 text-gray-300 hover:text-red-400 transition-colors group">
+            <div
+              class="w-10 h-10 bg-gradient-to-r from-red-500 to-pink-500 rounded-full flex items-center justify-center group-hover:scale-110 transition-transform">
+              <i class="fab fa-tiktok text-white"></i>
+            </div>
+            <span>warmingupid</span>
+          </a>
+
+          <a href="https://wa.me/6285895294530" target="_blank"
+            class="flex items-center space-x-3 text-gray-300 hover:text-green-400 transition-colors group">
+            <div
+              class="w-10 h-10 bg-gradient-to-r from-green-500 to-green-600 rounded-full flex items-center justify-center group-hover:scale-110 transition-transform">
+              <i class="fab fa-whatsapp text-white"></i>
+            </div>
+            <span>WhatsApp</span>
+          </a>
+        </div>
+
+        <!-- Support Links -->
+        <div class="pt-4 space-y-2">
+          <a href="#" class="block text-gray-400 hover:text-white transition-colors text-sm">
+            <i class="fas fa-shield-alt mr-2"></i>Privacy Policy
+          </a>
+          <a href="#" class="block text-gray-400 hover:text-white transition-colors text-sm">
+            <i class="fas fa-certificate mr-2"></i>Halal Certificate
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Bottom Section -->
+    <div class="border-t border-gray-600 pt-8 mt-8">
+      <div class="flex justify-center items-center">
+        <div class="text-center">
+          <p class="text-gray-400 text-sm">
+            © 2025 <span class="text-yellow-400 font-semibold">Ngolab™</span>. All Rights Reserved.
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
